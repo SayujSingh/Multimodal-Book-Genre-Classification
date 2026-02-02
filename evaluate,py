@@ -1,0 +1,104 @@
+import os
+import ast
+import torch
+import numpy as np
+import pandas as pd
+from PIL import Image
+from torchvision import transforms
+from transformers import DistilBertTokenizer
+from sklearn.metrics import f1_score, classification_report
+from tqdm import tqdm
+
+# Import your model class from your main file
+from main import MultimodalClassifier, MultimodalBookDataset, mlb, DEVICE, IMG_DIR, CSV_PATH
+
+# CONFIGURATION
+MODEL_PATH = "models/best_model_finetuned.pth"
+THRESHOLD_PATH = "models/optimized_thresholds.csv"
+
+def get_predictions(model, loader):
+    model.eval()
+    all_probs = []
+    all_targets = []
+    
+    print("Gathering model predictions...")
+    with torch.no_grad():
+        for batch in tqdm(loader):
+            out = model(
+                batch["ids"].to(DEVICE), 
+                batch["mask"].to(DEVICE), 
+                batch["image"].to(DEVICE)
+            )
+            all_probs.append(torch.sigmoid(out).cpu().numpy())
+            all_targets.append(batch["targets"].numpy())
+            
+    return np.vstack(all_probs), np.vstack(all_targets)
+
+def optimize_thresholds(targets, probs, classes):
+    print("Optimizing thresholds per genre...")
+    best_thresholds = []
+    for i in range(targets.shape[1]):
+        best_f1 = 0
+        best_thresh = 0.3
+        for thresh in np.linspace(0.05, 0.70, 50):
+            score = f1_score(targets[:, i], (probs[:, i] > thresh).astype(int))
+            if score > best_f1:
+                best_f1 = score
+                best_thresh = thresh
+        best_thresholds.append(best_thresh)
+    
+    df = pd.DataFrame({'genre': classes, 'best_threshold': best_thresholds})
+    df.to_csv(THRESHOLD_PATH, index=False)
+    return best_thresholds
+
+def predict_single_book(model, tokenizer, image_path, description, thresholds):
+    """Predict genres for a new, unseen book."""
+    transform = transforms.Compose([
+        transforms.Resize((224, 224)),
+        transforms.ToTensor(),
+        transforms.Normalize([0.485, 0.456, 0.406], [0.229, 0.224, 0.225])
+    ])
+    
+    # Process Text
+    enc = tokenizer(description, max_length=256, padding="max_length", truncation=True, return_tensors="pt")
+    
+    # Process Image
+    img = Image.open(image_path).convert("RGB")
+    img = transform(img).unsqueeze(0)
+    
+    model.eval()
+    with torch.no_grad():
+        out = model(enc["input_ids"].to(DEVICE), enc["attention_mask"].to(DEVICE), img.to(DEVICE))
+        probs = torch.sigmoid(out).cpu().numpy()[0]
+    
+    # Apply thresholds
+    pred_genres = [mlb.classes_[i] for i in range(len(probs)) if probs[i] > thresholds[i]]
+    return pred_genres
+
+def main():
+    # 1. Load Data & Model
+    # (Ensure mlb and val_loader are initialized here similar to main.py)
+    # For simplicity, we assume you've re-run the split or saved the val_df
+    
+    model = MultimodalClassifier(len(mlb.classes_)).to(DEVICE)
+    model.load_state_dict(torch.load(MODEL_PATH))
+    
+    # 2. Optimize
+    probs, targets = get_predictions(model, val_loader)
+    best_thresholds = optimize_thresholds(targets, probs, mlb.classes_)
+    
+    # 3. Final Report
+    final_preds = np.zeros_like(probs)
+    for i in range(len(best_thresholds)):
+        final_preds[:, i] = (probs[:, i] > best_thresholds[i]).astype(int)
+        
+    print("\n--- FINAL CLASSIFICATION REPORT ---")
+    print(classification_report(targets, final_preds, target_names=mlb.classes_))
+
+if __name__ == "__main__":
+    # main() # Run this once to generate thresholds
+    
+    # Example usage for a new book:
+    # my_thresholds = pd.read_csv(THRESHOLD_PATH)['best_threshold'].values
+    # genres = predict_single_book(model, tokenizer, "test_image.jpg", "A story about...", my_thresholds)
+    # print(f"Predicted Genres: {genres}")

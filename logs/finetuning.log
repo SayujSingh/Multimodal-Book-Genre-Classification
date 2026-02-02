@@ -1,0 +1,1206 @@
+2026-01-27 21:22:59,240 | INFO | Starting threshold optimization | Device: cuda
+2026-01-27 21:23:01,726 | INFO | Validation samples loaded: 1679
+2026-01-27 21:23:06,047 | INFO | Trained model loaded successfully.
+2026-01-27 21:23:06,048 | INFO | Step 1/2: Extracting prediction probabilities.
+2026-01-27 21:23:32,136 | INFO | Step 2/2: Optimizing thresholds per genre.
+2026-01-27 21:23:32,375 | INFO | Optimized threshold for '12th Century': 0.300
+2026-01-27 21:23:32,565 | INFO | Optimized threshold for '15th Century': 0.300
+2026-01-27 21:23:32,759 | INFO | Optimized threshold for '16th Century': 0.300
+2026-01-27 21:23:32,950 | INFO | Optimized threshold for '17th Century': 0.035
+2026-01-27 21:23:33,141 | INFO | Optimized threshold for '18th Century': 0.010
+2026-01-27 21:23:33,355 | INFO | Optimized threshold for '19th Century': 0.757
+2026-01-27 21:23:33,554 | INFO | Optimized threshold for '20th Century': 0.816
+2026-01-27 21:23:33,785 | INFO | Optimized threshold for '21st Century': 0.248
+2026-01-27 21:23:33,992 | INFO | Optimized threshold for 'Abuse': 0.680
+2026-01-27 21:23:34,182 | INFO | Optimized threshold for 'Academia': 0.300
+2026-01-27 21:23:34,386 | INFO | Optimized threshold for 'Academic': 0.300
+2026-01-27 21:23:34,613 | INFO | Optimized threshold for 'Action': 0.799
+2026-01-27 21:23:34,797 | INFO | Optimized threshold for 'Activism': 0.468
+2026-01-27 21:23:34,980 | INFO | Optimized threshold for 'Adhd': 0.300
+2026-01-27 21:23:35,171 | INFO | Optimized threshold for 'Adoption': 0.086
+2026-01-27 21:23:35,385 | INFO | Optimized threshold for 'Adult': 0.570
+2026-01-27 21:23:35,576 | INFO | Optimized threshold for 'Adult Fiction': 0.511
+2026-01-27 21:23:35,788 | INFO | Optimized threshold for 'Adventure': 0.774
+2026-01-27 21:23:35,980 | INFO | Optimized threshold for 'Africa': 0.842
+2026-01-27 21:23:36,170 | INFO | Optimized threshold for 'African American': 0.825
+2026-01-27 21:23:36,367 | INFO | Optimized threshold for 'African American Literature': 0.300
+2026-01-27 21:23:36,557 | INFO | Optimized threshold for 'African Literature': 0.663
+2026-01-27 21:23:36,760 | INFO | Optimized threshold for 'Agriculture': 0.300
+2026-01-27 21:23:36,957 | INFO | Optimized threshold for 'Alchemy': 0.300
+2026-01-27 21:23:37,163 | INFO | Optimized threshold for 'Algeria': 0.300
+2026-01-27 21:23:37,352 | INFO | Optimized threshold for 'Aliens': 0.197
+2026-01-27 21:23:37,534 | INFO | Optimized threshold for 'Alternate History': 0.222
+2026-01-27 21:23:37,715 | INFO | Optimized threshold for 'Alternate Universe': 0.300
+2026-01-27 21:23:37,917 | INFO | Optimized threshold for 'Amazon': 0.723
+2026-01-27 21:23:38,105 | INFO | Optimized threshold for 'American': 0.833
+2026-01-27 21:23:38,296 | INFO | Optimized threshold for 'American Civil War': 0.300
+2026-01-27 21:23:38,484 | INFO | Optimized threshold for 'American History': 0.850
+2026-01-27 21:23:38,670 | INFO | Optimized threshold for 'American Revolution': 0.765
+2026-01-27 21:23:38,862 | INFO | Optimized threshold for 'American Revolutionary War': 0.300
+2026-01-27 21:23:39,060 | INFO | Optimized threshold for 'Americana': 0.300
+2026-01-27 21:23:39,248 | INFO | Optimized threshold for 'Amish': 0.392
+2026-01-27 21:23:39,435 | INFO | Optimized threshold for 'Anarchism': 0.300
+2026-01-27 21:23:39,637 | INFO | Optimized threshold for 'Ancient': 0.706
+2026-01-27 21:23:39,831 | INFO | Optimized threshold for 'Ancient History': 0.300
+2026-01-27 21:23:40,015 | INFO | Optimized threshold for 'Angels': 0.697
+2026-01-27 21:23:40,204 | INFO | Optimized threshold for 'Animal Fiction': 0.383
+2026-01-27 21:23:40,388 | INFO | Optimized threshold for 'Animals': 0.850
+2026-01-27 21:23:40,578 | INFO | Optimized threshold for 'Anthologies': 0.680
+2026-01-27 21:23:40,775 | INFO | Optimized threshold for 'Anthropology': 0.833
+2026-01-27 21:23:40,966 | INFO | Optimized threshold for 'Anti Racist': 0.706
+2026-01-27 21:23:41,156 | INFO | Optimized threshold for 'Apocalyptic': 0.035
+2026-01-27 21:23:41,348 | INFO | Optimized threshold for 'Archaeology': 0.300
+2026-01-27 21:23:41,535 | INFO | Optimized threshold for 'Architecture': 0.300
+2026-01-27 21:23:41,729 | INFO | Optimized threshold for 'Art': 0.850
+2026-01-27 21:23:41,937 | INFO | Optimized threshold for 'Art Design': 0.300
+2026-01-27 21:23:42,129 | INFO | Optimized threshold for 'Art History': 0.400
+2026-01-27 21:23:42,385 | INFO | Optimized threshold for 'Arthurian': 0.782
+2026-01-27 21:23:42,620 | INFO | Optimized threshold for 'Artificial Intelligence': 0.300
+2026-01-27 21:23:42,821 | INFO | Optimized threshold for 'Asia': 0.799
+2026-01-27 21:23:43,046 | INFO | Optimized threshold for 'Asian Literature': 0.680
+2026-01-27 21:23:43,259 | INFO | Optimized threshold for 'Astrology': 0.300
+2026-01-27 21:23:43,446 | INFO | Optimized threshold for 'Astronomy': 0.816
+2026-01-27 21:23:43,646 | INFO | Optimized threshold for 'Atheism': 0.621
+2026-01-27 21:23:43,826 | INFO | Optimized threshold for 'Audiobook': 0.502
+2026-01-27 21:23:44,012 | INFO | Optimized threshold for 'Australia': 0.612
+2026-01-27 21:23:44,199 | INFO | Optimized threshold for 'Autistic Spectrum Disorder': 0.765
+2026-01-27 21:23:44,402 | INFO | Optimized threshold for 'Autobiography': 0.562
+2026-01-27 21:23:44,597 | INFO | Optimized threshold for 'Aviation': 0.300
+2026-01-27 21:23:44,785 | INFO | Optimized threshold for 'BDSM': 0.731
+2026-01-27 21:23:44,975 | INFO | Optimized threshold for 'Bande Dessinée': 0.300
+2026-01-27 21:23:45,180 | INFO | Optimized threshold for 'Banned Books': 0.129
+2026-01-27 21:23:45,372 | INFO | Optimized threshold for 'Baseball': 0.129
+2026-01-27 21:23:45,564 | INFO | Optimized threshold for 'Basketball': 0.300
+2026-01-27 21:23:45,751 | INFO | Optimized threshold for 'Batman': 0.300
+2026-01-27 21:23:45,938 | INFO | Optimized threshold for 'Beauty and The Beast': 0.300
+2026-01-27 21:23:46,129 | INFO | Optimized threshold for 'Biblical Fiction': 0.300
+2026-01-27 21:23:46,322 | INFO | Optimized threshold for 'Biography': 0.765
+2026-01-27 21:23:46,519 | INFO | Optimized threshold for 'Biography Memoir': 0.417
+2026-01-27 21:23:46,705 | INFO | Optimized threshold for 'Biology': 0.808
+2026-01-27 21:23:46,898 | INFO | Optimized threshold for 'Birds': 0.300
+2026-01-27 21:23:47,083 | INFO | Optimized threshold for 'Bizarro Fiction': 0.035
+2026-01-27 21:23:47,271 | INFO | Optimized threshold for 'Boarding School': 0.300
+2026-01-27 21:23:47,463 | INFO | Optimized threshold for 'Book Club': 0.680
+2026-01-27 21:23:47,653 | INFO | Optimized threshold for 'Books About Books': 0.528
+2026-01-27 21:23:47,843 | INFO | Optimized threshold for 'Botswana': 0.300
+2026-01-27 21:23:48,036 | INFO | Optimized threshold for 'Brain': 0.791
+2026-01-27 21:23:48,245 | INFO | Optimized threshold for 'Brazil': 0.300
+2026-01-27 21:23:48,428 | INFO | Optimized threshold for 'British Literature': 0.850
+2026-01-27 21:23:48,638 | INFO | Optimized threshold for 'Buddhism': 0.816
+2026-01-27 21:23:48,878 | INFO | Optimized threshold for 'Buisness': 0.578
+2026-01-27 21:23:49,079 | INFO | Optimized threshold for 'Business': 0.850
+2026-01-27 21:23:49,263 | INFO | Optimized threshold for 'Canada': 0.808
+2026-01-27 21:23:49,465 | INFO | Optimized threshold for 'Canadian Literature': 0.300
+2026-01-27 21:23:49,653 | INFO | Optimized threshold for 'Catholic': 0.052
+2026-01-27 21:23:49,842 | INFO | Optimized threshold for 'Cats': 0.494
+2026-01-27 21:23:50,035 | INFO | Optimized threshold for 'Chapter Books': 0.300
+2026-01-27 21:23:50,219 | INFO | Optimized threshold for 'Chemistry': 0.010
+2026-01-27 21:23:50,413 | INFO | Optimized threshold for 'Chick Lit': 0.680
+2026-01-27 21:23:50,599 | INFO | Optimized threshold for 'Childrens': 0.850
+2026-01-27 21:23:50,792 | INFO | Optimized threshold for 'Childrens Classics': 0.300
+2026-01-27 21:23:50,975 | INFO | Optimized threshold for 'China': 0.553
+2026-01-27 21:23:51,158 | INFO | Optimized threshold for 'Chinese Literature': 0.300
+2026-01-27 21:23:51,345 | INFO | Optimized threshold for 'Christian': 0.833
+2026-01-27 21:23:51,544 | INFO | Optimized threshold for 'Christian Fantasy': 0.027
+2026-01-27 21:23:51,732 | INFO | Optimized threshold for 'Christian Fiction': 0.842
+2026-01-27 21:23:51,920 | INFO | Optimized threshold for 'Christian Historical Fiction': 0.300
+2026-01-27 21:23:52,099 | INFO | Optimized threshold for 'Christian Living': 0.842
+2026-01-27 21:23:52,297 | INFO | Optimized threshold for 'Christian Non Fiction': 0.205
+2026-01-27 21:23:52,484 | INFO | Optimized threshold for 'Christian Romance': 0.300
+2026-01-27 21:23:52,699 | INFO | Optimized threshold for 'Christianity': 0.850
+2026-01-27 21:23:52,880 | INFO | Optimized threshold for 'Christmas': 0.536
+2026-01-27 21:23:53,078 | INFO | Optimized threshold for 'Church': 0.689
+2026-01-27 21:23:53,258 | INFO | Optimized threshold for 'Cities': 0.300
+2026-01-27 21:23:53,443 | INFO | Optimized threshold for 'Civil War': 0.816
+2026-01-27 21:23:53,621 | INFO | Optimized threshold for 'Classic Literature': 0.078
+2026-01-27 21:23:53,806 | INFO | Optimized threshold for 'Classical Music': 0.300
+2026-01-27 21:23:53,988 | INFO | Optimized threshold for 'Classics': 0.731
+2026-01-27 21:23:54,173 | INFO | Optimized threshold for 'Clean Romance': 0.300
+2026-01-27 21:23:54,367 | INFO | Optimized threshold for 'Climate Change': 0.757
+2026-01-27 21:23:54,568 | INFO | Optimized threshold for 'Climate Change Fiction': 0.300
+2026-01-27 21:23:54,765 | INFO | Optimized threshold for 'Collections': 0.154
+2026-01-27 21:23:54,946 | INFO | Optimized threshold for 'College': 0.383
+2026-01-27 21:23:55,131 | INFO | Optimized threshold for 'Comedian': 0.300
+2026-01-27 21:23:55,310 | INFO | Optimized threshold for 'Comedy': 0.714
+2026-01-27 21:23:55,504 | INFO | Optimized threshold for 'Comic Book': 0.842
+2026-01-27 21:23:55,683 | INFO | Optimized threshold for 'Comic Strips': 0.010
+2026-01-27 21:23:55,867 | INFO | Optimized threshold for 'Comics': 0.816
+2026-01-27 21:23:56,053 | INFO | Optimized threshold for 'Coming Of Age': 0.621
+2026-01-27 21:23:56,245 | INFO | Optimized threshold for 'Communication': 0.808
+2026-01-27 21:23:56,434 | INFO | Optimized threshold for 'Computer Science': 0.061
+2026-01-27 21:23:56,612 | INFO | Optimized threshold for 'Conspiracy Theories': 0.052
+2026-01-27 21:23:56,798 | INFO | Optimized threshold for 'Contemporary': 0.680
+2026-01-27 21:23:56,977 | INFO | Optimized threshold for 'Contemporary Romance': 0.833
+2026-01-27 21:23:57,161 | INFO | Optimized threshold for 'Cookbooks': 0.782
+2026-01-27 21:23:57,342 | INFO | Optimized threshold for 'Cooking': 0.621
+2026-01-27 21:23:57,541 | INFO | Optimized threshold for 'Counselling': 0.146
+2026-01-27 21:23:57,753 | INFO | Optimized threshold for 'Counting': 0.300
+2026-01-27 21:23:57,953 | INFO | Optimized threshold for 'Cozy Mystery': 0.197
+2026-01-27 21:23:58,137 | INFO | Optimized threshold for 'Crafts': 0.300
+2026-01-27 21:23:58,317 | INFO | Optimized threshold for 'Crime': 0.842
+2026-01-27 21:23:58,526 | INFO | Optimized threshold for 'Criticism': 0.300
+2026-01-27 21:23:58,737 | INFO | Optimized threshold for 'Cthulhu Mythos': 0.300
+2026-01-27 21:23:58,935 | INFO | Optimized threshold for 'Culinary': 0.621
+2026-01-27 21:23:59,133 | INFO | Optimized threshold for 'Cults': 0.300
+2026-01-27 21:23:59,316 | INFO | Optimized threshold for 'Cultural': 0.273
+2026-01-27 21:23:59,498 | INFO | Optimized threshold for 'Cyberpunk': 0.460
+2026-01-27 21:23:59,733 | INFO | Optimized threshold for 'Cycling': 0.300
+2026-01-27 21:23:59,937 | INFO | Optimized threshold for 'Czech Literature': 0.612
+2026-01-27 21:24:00,122 | INFO | Optimized threshold for 'Danish': 0.300
+2026-01-27 21:24:00,316 | INFO | Optimized threshold for 'Dark': 0.680
+2026-01-27 21:24:00,514 | INFO | Optimized threshold for 'Dark Fantasy': 0.519
+2026-01-27 21:24:00,700 | INFO | Optimized threshold for 'Dc Comics': 0.300
+2026-01-27 21:24:00,905 | INFO | Optimized threshold for 'Death': 0.706
+2026-01-27 21:24:01,108 | INFO | Optimized threshold for 'Demons': 0.095
+2026-01-27 21:24:01,286 | INFO | Optimized threshold for 'Denmark': 0.069
+2026-01-27 21:24:01,469 | INFO | Optimized threshold for 'Design': 0.689
+2026-01-27 21:24:01,654 | INFO | Optimized threshold for 'Detective': 0.816
+2026-01-27 21:24:01,839 | INFO | Optimized threshold for 'Diary': 0.300
+2026-01-27 21:24:02,026 | INFO | Optimized threshold for 'Diets': 0.300
+2026-01-27 21:24:02,215 | INFO | Optimized threshold for 'Dinosaurs': 0.451
+2026-01-27 21:24:02,411 | INFO | Optimized threshold for 'Disability': 0.595
+2026-01-27 21:24:02,588 | INFO | Optimized threshold for 'Divination': 0.300
+2026-01-27 21:24:02,769 | INFO | Optimized threshold for 'Divorce': 0.300
+2026-01-27 21:24:02,954 | INFO | Optimized threshold for 'Dogs': 0.612
+2026-01-27 21:24:03,139 | INFO | Optimized threshold for 'Dragonlance': 0.300
+2026-01-27 21:24:03,325 | INFO | Optimized threshold for 'Dragons': 0.808
+2026-01-27 21:24:03,512 | INFO | Optimized threshold for 'Drama': 0.723
+2026-01-27 21:24:03,742 | INFO | Optimized threshold for 'Dungeons and Dragons': 0.300
+2026-01-27 21:24:03,984 | INFO | Optimized threshold for 'Dutch Literature': 0.300
+2026-01-27 21:24:04,199 | INFO | Optimized threshold for 'Dystopia': 0.672
+2026-01-27 21:24:04,376 | INFO | Optimized threshold for 'Ecology': 0.332
+2026-01-27 21:24:04,572 | INFO | Optimized threshold for 'Economics': 0.850
+2026-01-27 21:24:04,753 | INFO | Optimized threshold for 'Education': 0.663
+2026-01-27 21:24:04,950 | INFO | Optimized threshold for 'Egypt': 0.570
+2026-01-27 21:24:05,142 | INFO | Optimized threshold for 'Egyptian Literature': 0.300
+2026-01-27 21:24:05,332 | INFO | Optimized threshold for 'Elves': 0.300
+2026-01-27 21:24:05,531 | INFO | Optimized threshold for 'Emotion': 0.300
+2026-01-27 21:24:05,750 | INFO | Optimized threshold for 'Engineering': 0.010
+2026-01-27 21:24:05,933 | INFO | Optimized threshold for 'English Literature': 0.300
+2026-01-27 21:24:06,125 | INFO | Optimized threshold for 'Entrepreneurship': 0.706
+2026-01-27 21:24:06,309 | INFO | Optimized threshold for 'Environment': 0.825
+2026-01-27 21:24:06,494 | INFO | Optimized threshold for 'Epic': 0.842
+2026-01-27 21:24:06,685 | INFO | Optimized threshold for 'Epic Fantasy': 0.842
+2026-01-27 21:24:06,885 | INFO | Optimized threshold for 'Erotic Romance': 0.791
+2026-01-27 21:24:07,081 | INFO | Optimized threshold for 'Erotica': 0.740
+2026-01-27 21:24:07,286 | INFO | Optimized threshold for 'Espionage': 0.799
+2026-01-27 21:24:07,473 | INFO | Optimized threshold for 'Essays': 0.833
+2026-01-27 21:24:07,657 | INFO | Optimized threshold for 'Ethiopia': 0.300
+2026-01-27 21:24:07,838 | INFO | Optimized threshold for 'Eugenics': 0.300
+2026-01-27 21:24:08,013 | INFO | Optimized threshold for 'European History': 0.163
+2026-01-27 21:24:08,211 | INFO | Optimized threshold for 'European Literature': 0.300
+2026-01-27 21:24:08,395 | INFO | Optimized threshold for 'Evolution': 0.850
+2026-01-27 21:24:08,582 | INFO | Optimized threshold for 'Fae': 0.748
+2026-01-27 21:24:08,767 | INFO | Optimized threshold for 'Fairies': 0.672
+2026-01-27 21:24:08,947 | INFO | Optimized threshold for 'Fairy Tale Retellings': 0.300
+2026-01-27 21:24:09,129 | INFO | Optimized threshold for 'Fairy Tales': 0.842
+2026-01-27 21:24:09,314 | INFO | Optimized threshold for 'Faith': 0.774
+2026-01-27 21:24:09,497 | INFO | Optimized threshold for 'Family': 0.765
+2026-01-27 21:24:09,676 | INFO | Optimized threshold for 'Fan Fiction': 0.300
+2026-01-27 21:24:09,857 | INFO | Optimized threshold for 'Fantasy': 0.621
+2026-01-27 21:24:10,049 | INFO | Optimized threshold for 'Fantasy Romance': 0.621
+2026-01-27 21:24:10,238 | INFO | Optimized threshold for 'Far Right': 0.300
+2026-01-27 21:24:10,419 | INFO | Optimized threshold for 'Fat': 0.300
+2026-01-27 21:24:10,598 | INFO | Optimized threshold for 'Fat Acceptance': 0.300
+2026-01-27 21:24:10,784 | INFO | Optimized threshold for 'Fat Studies': 0.300
+2026-01-27 21:24:10,974 | INFO | Optimized threshold for 'Female Authors': 0.300
+2026-01-27 21:24:11,163 | INFO | Optimized threshold for 'Feminism': 0.782
+2026-01-27 21:24:11,345 | INFO | Optimized threshold for 'Femme Femme': 0.069
+2026-01-27 21:24:11,537 | INFO | Optimized threshold for 'Fiction': 0.434
+2026-01-27 21:24:11,725 | INFO | Optimized threshold for 'Fighters': 0.300
+2026-01-27 21:24:11,914 | INFO | Optimized threshold for 'Film': 0.231
+2026-01-27 21:24:12,091 | INFO | Optimized threshold for 'Finance': 0.850
+2026-01-27 21:24:12,273 | INFO | Optimized threshold for 'Finnish Literature': 0.300
+2026-01-27 21:24:12,448 | INFO | Optimized threshold for 'Fitness': 0.052
+2026-01-27 21:24:12,650 | INFO | Optimized threshold for 'Flash Fiction': 0.300
+2026-01-27 21:24:12,836 | INFO | Optimized threshold for 'Folk Tales': 0.300
+2026-01-27 21:24:13,017 | INFO | Optimized threshold for 'Folklore': 0.300
+2026-01-27 21:24:13,217 | INFO | Optimized threshold for 'Food': 0.782
+2026-01-27 21:24:13,404 | INFO | Optimized threshold for 'Food Writing': 0.300
+2026-01-27 21:24:13,591 | INFO | Optimized threshold for 'Food and Drink': 0.300
+2026-01-27 21:24:13,868 | INFO | Optimized threshold for 'Foodie': 0.300
+2026-01-27 21:24:14,053 | INFO | Optimized threshold for 'Football': 0.300
+2026-01-27 21:24:14,248 | INFO | Optimized threshold for 'Forgotten Realms': 0.300
+2026-01-27 21:24:14,443 | INFO | Optimized threshold for 'Fostering': 0.300
+2026-01-27 21:24:14,671 | INFO | Optimized threshold for 'France': 0.850
+2026-01-27 21:24:14,865 | INFO | Optimized threshold for 'French Literature': 0.842
+2026-01-27 21:24:15,075 | INFO | Optimized threshold for 'French Revolution': 0.300
+2026-01-27 21:24:15,270 | INFO | Optimized threshold for 'Futurism': 0.300
+2026-01-27 21:24:15,465 | INFO | Optimized threshold for 'Futuristic': 0.300
+2026-01-27 21:24:15,652 | INFO | Optimized threshold for 'Games': 0.222
+2026-01-27 21:24:15,835 | INFO | Optimized threshold for 'Gaming': 0.197
+2026-01-27 21:24:16,016 | INFO | Optimized threshold for 'Gardening': 0.035
+2026-01-27 21:24:16,202 | INFO | Optimized threshold for 'Gay': 0.655
+2026-01-27 21:24:16,379 | INFO | Optimized threshold for 'Gay Fiction': 0.300
+2026-01-27 21:24:16,557 | INFO | Optimized threshold for 'Gender': 0.825
+2026-01-27 21:24:16,737 | INFO | Optimized threshold for 'Gender Studies': 0.502
+2026-01-27 21:24:16,922 | INFO | Optimized threshold for 'Genetics': 0.300
+2026-01-27 21:24:17,104 | INFO | Optimized threshold for 'Geography': 0.137
+2026-01-27 21:24:17,288 | INFO | Optimized threshold for 'Geology': 0.300
+2026-01-27 21:24:17,473 | INFO | Optimized threshold for 'German Literature': 0.842
+2026-01-27 21:24:17,655 | INFO | Optimized threshold for 'Germany': 0.680
+2026-01-27 21:24:17,840 | INFO | Optimized threshold for 'Ghana': 0.300
+2026-01-27 21:24:18,024 | INFO | Optimized threshold for 'Ghost Stories': 0.300
+2026-01-27 21:24:18,202 | INFO | Optimized threshold for 'Ghosts': 0.494
+2026-01-27 21:24:18,390 | INFO | Optimized threshold for 'Global Warming': 0.300
+2026-01-27 21:24:18,603 | INFO | Optimized threshold for 'God': 0.300
+2026-01-27 21:24:18,785 | INFO | Optimized threshold for 'Gothic': 0.842
+2026-01-27 21:24:18,972 | INFO | Optimized threshold for 'Government': 0.300
+2026-01-27 21:24:19,155 | INFO | Optimized threshold for 'Graphic Novels': 0.799
+2026-01-27 21:24:19,341 | INFO | Optimized threshold for 'Graphic Novels Comics': 0.714
+2026-01-27 21:24:19,524 | INFO | Optimized threshold for 'Greece': 0.300
+2026-01-27 21:24:19,707 | INFO | Optimized threshold for 'Greek Mythology': 0.595
+2026-01-27 21:24:19,889 | INFO | Optimized threshold for 'Guidebook': 0.300
+2026-01-27 21:24:20,078 | INFO | Optimized threshold for 'Halloween': 0.282
+2026-01-27 21:24:20,266 | INFO | Optimized threshold for 'Hard Science Fiction': 0.300
+2026-01-27 21:24:20,449 | INFO | Optimized threshold for 'Health': 0.816
+2026-01-27 21:24:20,627 | INFO | Optimized threshold for 'Health Care': 0.300
+2026-01-27 21:24:20,813 | INFO | Optimized threshold for 'Heroic Fantasy': 0.300
+2026-01-27 21:24:20,991 | INFO | Optimized threshold for 'High Fantasy': 0.799
+2026-01-27 21:24:21,166 | INFO | Optimized threshold for 'High School': 0.655
+2026-01-27 21:24:21,351 | INFO | Optimized threshold for 'Hinduism': 0.300
+2026-01-27 21:24:21,538 | INFO | Optimized threshold for 'Hip Hop': 0.300
+2026-01-27 21:24:21,722 | INFO | Optimized threshold for 'Historical': 0.757
+2026-01-27 21:24:21,901 | INFO | Optimized threshold for 'Historical Fantasy': 0.300
+2026-01-27 21:24:22,098 | INFO | Optimized threshold for 'Historical Fiction': 0.808
+2026-01-27 21:24:22,285 | INFO | Optimized threshold for 'Historical Mystery': 0.799
+2026-01-27 21:24:22,479 | INFO | Optimized threshold for 'Historical Romance': 0.850
+2026-01-27 21:24:22,673 | INFO | Optimized threshold for 'History': 0.825
+2026-01-27 21:24:22,855 | INFO | Optimized threshold for 'History Of Science': 0.494
+2026-01-27 21:24:23,031 | INFO | Optimized threshold for 'Hockey': 0.300
+2026-01-27 21:24:23,215 | INFO | Optimized threshold for 'Holiday': 0.409
+2026-01-27 21:24:23,395 | INFO | Optimized threshold for 'Holocaust': 0.511
+2026-01-27 21:24:23,586 | INFO | Optimized threshold for 'Home Economics': 0.300
+2026-01-27 21:24:23,782 | INFO | Optimized threshold for 'Horror': 0.799
+2026-01-27 21:24:23,969 | INFO | Optimized threshold for 'Horse Racing': 0.300
+2026-01-27 21:24:24,157 | INFO | Optimized threshold for 'Horses': 0.570
+2026-01-27 21:24:24,351 | INFO | Optimized threshold for 'How To': 0.400
+2026-01-27 21:24:24,543 | INFO | Optimized threshold for 'Hugo Awards': 0.578
+2026-01-27 21:24:24,737 | INFO | Optimized threshold for 'Humor': 0.731
+2026-01-27 21:24:24,952 | INFO | Optimized threshold for 'Hungarian Literature': 0.300
+2026-01-27 21:24:25,230 | INFO | Optimized threshold for 'Hungary': 0.300
+2026-01-27 21:24:25,427 | INFO | Optimized threshold for 'Illness': 0.300
+2026-01-27 21:24:25,623 | INFO | Optimized threshold for 'India': 0.842
+2026-01-27 21:24:25,822 | INFO | Optimized threshold for 'Indian Literature': 0.850
+2026-01-27 21:24:25,998 | INFO | Optimized threshold for 'Indonesian Literature': 0.300
+2026-01-27 21:24:26,194 | INFO | Optimized threshold for 'Inspirational': 0.791
+2026-01-27 21:24:26,415 | INFO | Optimized threshold for 'International': 0.300
+2026-01-27 21:24:26,631 | INFO | Optimized threshold for 'International Development': 0.300
+2026-01-27 21:24:26,861 | INFO | Optimized threshold for 'International Relations': 0.300
+2026-01-27 21:24:27,069 | INFO | Optimized threshold for 'Internet': 0.290
+2026-01-27 21:24:27,293 | INFO | Optimized threshold for 'Iran': 0.468
+2026-01-27 21:24:27,495 | INFO | Optimized threshold for 'Ireland': 0.740
+2026-01-27 21:24:27,732 | INFO | Optimized threshold for 'Irish Literature': 0.587
+2026-01-27 21:24:27,961 | INFO | Optimized threshold for 'Islam': 0.816
+2026-01-27 21:24:28,142 | INFO | Optimized threshold for 'Israel': 0.417
+2026-01-27 21:24:28,343 | INFO | Optimized threshold for 'Italian Literature': 0.731
+2026-01-27 21:24:28,531 | INFO | Optimized threshold for 'Italy': 0.825
+2026-01-27 21:24:28,712 | INFO | Optimized threshold for 'Japan': 0.842
+2026-01-27 21:24:28,894 | INFO | Optimized threshold for 'Japanese Literature': 0.663
+2026-01-27 21:24:29,080 | INFO | Optimized threshold for 'Jewish': 0.468
+2026-01-27 21:24:29,263 | INFO | Optimized threshold for 'Josei': 0.300
+2026-01-27 21:24:29,438 | INFO | Optimized threshold for 'Journal': 0.300
+2026-01-27 21:24:29,629 | INFO | Optimized threshold for 'Journaling': 0.154
+2026-01-27 21:24:29,827 | INFO | Optimized threshold for 'Journalism': 0.663
+2026-01-27 21:24:30,013 | INFO | Optimized threshold for 'Judaism': 0.300
+2026-01-27 21:24:30,206 | INFO | Optimized threshold for 'Juvenile': 0.774
+2026-01-27 21:24:30,404 | INFO | Optimized threshold for 'Kenya': 0.300
+2026-01-27 21:24:30,624 | INFO | Optimized threshold for 'Kids': 0.774
+2026-01-27 21:24:30,823 | INFO | Optimized threshold for 'LGBT': 0.723
+2026-01-27 21:24:31,020 | INFO | Optimized threshold for 'Language': 0.366
+2026-01-27 21:24:31,217 | INFO | Optimized threshold for 'Latin American': 0.706
+2026-01-27 21:24:31,396 | INFO | Optimized threshold for 'Latin American Literature': 0.300
+2026-01-27 21:24:31,572 | INFO | Optimized threshold for 'Law': 0.485
+2026-01-27 21:24:31,759 | INFO | Optimized threshold for 'Lds': 0.417
+2026-01-27 21:24:31,954 | INFO | Optimized threshold for 'Lds Fiction': 0.300
+2026-01-27 21:24:32,136 | INFO | Optimized threshold for 'Leadership': 0.808
+2026-01-27 21:24:32,316 | INFO | Optimized threshold for 'Lebanon': 0.300
+2026-01-27 21:24:32,491 | INFO | Optimized threshold for 'Legal Thriller': 0.782
+2026-01-27 21:24:32,665 | INFO | Optimized threshold for 'Lesbian': 0.383
+2026-01-27 21:24:32,841 | INFO | Optimized threshold for 'Lesbian Romance': 0.358
+2026-01-27 21:24:33,022 | INFO | Optimized threshold for 'Liberia': 0.300
+2026-01-27 21:24:33,197 | INFO | Optimized threshold for 'Light Novel': 0.265
+2026-01-27 21:24:33,376 | INFO | Optimized threshold for 'Linguistics': 0.239
+2026-01-27 21:24:33,600 | INFO | Optimized threshold for 'Literary Criticism': 0.146
+2026-01-27 21:24:33,814 | INFO | Optimized threshold for 'Literary Fiction': 0.825
+2026-01-27 21:24:34,036 | INFO | Optimized threshold for 'Literature': 0.833
+2026-01-27 21:24:34,252 | INFO | Optimized threshold for 'Logic': 0.300
+2026-01-27 21:24:34,436 | INFO | Optimized threshold for 'Love': 0.129
+2026-01-27 21:24:34,616 | INFO | Optimized threshold for 'Love Inspired': 0.300
+2026-01-27 21:24:34,793 | INFO | Optimized threshold for 'Love Inspired Historical': 0.300
+2026-01-27 21:24:34,972 | INFO | Optimized threshold for 'Love Inspired Suspense': 0.300
+2026-01-27 21:24:35,148 | INFO | Optimized threshold for 'Love Story': 0.595
+2026-01-27 21:24:35,327 | INFO | Optimized threshold for 'Lovecraftian': 0.300
+2026-01-27 21:24:35,515 | INFO | Optimized threshold for 'M F Romance': 0.035
+2026-01-27 21:24:35,695 | INFO | Optimized threshold for 'M M Contemporary': 0.300
+2026-01-27 21:24:35,872 | INFO | Optimized threshold for 'M M Romance': 0.315
+2026-01-27 21:24:36,047 | INFO | Optimized threshold for 'Magic': 0.850
+2026-01-27 21:24:36,220 | INFO | Optimized threshold for 'Magical Realism': 0.765
+2026-01-27 21:24:36,407 | INFO | Optimized threshold for 'Malawi': 0.300
+2026-01-27 21:24:36,591 | INFO | Optimized threshold for 'Management': 0.799
+2026-01-27 21:24:36,765 | INFO | Optimized threshold for 'Manga': 0.808
+2026-01-27 21:24:36,946 | INFO | Optimized threshold for 'Marathi': 0.197
+2026-01-27 21:24:37,125 | INFO | Optimized threshold for 'Maritime': 0.300
+2026-01-27 21:24:37,314 | INFO | Optimized threshold for 'Marriage': 0.799
+2026-01-27 21:24:37,497 | INFO | Optimized threshold for 'Martial Arts': 0.300
+2026-01-27 21:24:37,675 | INFO | Optimized threshold for 'Mathematics': 0.468
+2026-01-27 21:24:37,857 | INFO | Optimized threshold for 'Mauritius': 0.300
+2026-01-27 21:24:38,038 | INFO | Optimized threshold for 'Media Tie In': 0.300
+2026-01-27 21:24:38,221 | INFO | Optimized threshold for 'Medical': 0.706
+2026-01-27 21:24:38,396 | INFO | Optimized threshold for 'Medicine': 0.842
+2026-01-27 21:24:38,576 | INFO | Optimized threshold for 'Medieval': 0.850
+2026-01-27 21:24:38,777 | INFO | Optimized threshold for 'Medieval History': 0.300
+2026-01-27 21:24:38,950 | INFO | Optimized threshold for 'Medieval Romance': 0.383
+2026-01-27 21:24:39,133 | INFO | Optimized threshold for 'Memoir': 0.638
+2026-01-27 21:24:39,331 | INFO | Optimized threshold for 'Menage': 0.349
+2026-01-27 21:24:39,512 | INFO | Optimized threshold for 'Mental Health': 0.663
+2026-01-27 21:24:39,686 | INFO | Optimized threshold for 'Mental Illness': 0.349
+2026-01-27 21:24:39,862 | INFO | Optimized threshold for 'Mermaids': 0.300
+2026-01-27 21:24:40,041 | INFO | Optimized threshold for 'Metaphysics': 0.300
+2026-01-27 21:24:40,213 | INFO | Optimized threshold for 'Microhistory': 0.300
+2026-01-27 21:24:40,393 | INFO | Optimized threshold for 'Middle Grade': 0.850
+2026-01-27 21:24:40,581 | INFO | Optimized threshold for 'Military Fiction': 0.816
+2026-01-27 21:24:40,756 | INFO | Optimized threshold for 'Military History': 0.799
+2026-01-27 21:24:40,948 | INFO | Optimized threshold for 'Military Romance': 0.300
+2026-01-27 21:24:41,125 | INFO | Optimized threshold for 'Military Science Fiction': 0.214
+2026-01-27 21:24:41,301 | INFO | Optimized threshold for 'Modern': 0.137
+2026-01-27 21:24:41,479 | INFO | Optimized threshold for 'Modern Classics': 0.300
+2026-01-27 21:24:41,658 | INFO | Optimized threshold for 'Money': 0.638
+2026-01-27 21:24:41,833 | INFO | Optimized threshold for 'Monsters': 0.300
+2026-01-27 21:24:42,025 | INFO | Optimized threshold for 'Morocco': 0.300
+2026-01-27 21:24:42,210 | INFO | Optimized threshold for 'Mountaineering': 0.300
+2026-01-27 21:24:42,385 | INFO | Optimized threshold for 'Murder Mystery': 0.426
+2026-01-27 21:24:42,566 | INFO | Optimized threshold for 'Music': 0.443
+2026-01-27 21:24:42,744 | INFO | Optimized threshold for 'Musicals': 0.300
+2026-01-27 21:24:42,920 | INFO | Optimized threshold for 'Musicians': 0.300
+2026-01-27 21:24:43,100 | INFO | Optimized threshold for 'Mystery': 0.833
+2026-01-27 21:24:43,277 | INFO | Optimized threshold for 'Mystery Thriller': 0.850
+2026-01-27 21:24:43,454 | INFO | Optimized threshold for 'Mysticism': 0.300
+2026-01-27 21:24:43,628 | INFO | Optimized threshold for 'Mythology': 0.723
+2026-01-27 21:24:43,813 | INFO | Optimized threshold for 'Native American History': 0.300
+2026-01-27 21:24:44,000 | INFO | Optimized threshold for 'Native Americans': 0.300
+2026-01-27 21:24:44,182 | INFO | Optimized threshold for 'Natural History': 0.300
+2026-01-27 21:24:44,372 | INFO | Optimized threshold for 'Nature': 0.782
+2026-01-27 21:24:44,546 | INFO | Optimized threshold for 'Naval History': 0.300
+2026-01-27 21:24:44,749 | INFO | Optimized threshold for 'Neuroscience': 0.765
+2026-01-27 21:24:44,956 | INFO | Optimized threshold for 'New Adult': 0.791
+2026-01-27 21:24:45,147 | INFO | Optimized threshold for 'New Adult Romance': 0.300
+2026-01-27 21:24:45,333 | INFO | Optimized threshold for 'New Age': 0.816
+2026-01-27 21:24:45,542 | INFO | Optimized threshold for 'New Weird': 0.300
+2026-01-27 21:24:45,786 | INFO | Optimized threshold for 'New York': 0.137
+2026-01-27 21:24:45,972 | INFO | Optimized threshold for 'Nigeria': 0.300
+2026-01-27 21:24:46,154 | INFO | Optimized threshold for 'Nobel Prize': 0.188
+2026-01-27 21:24:46,351 | INFO | Optimized threshold for 'Noir': 0.646
+2026-01-27 21:24:46,527 | INFO | Optimized threshold for 'Nonfiction': 0.757
+2026-01-27 21:24:46,725 | INFO | Optimized threshold for 'Nordic Noir': 0.300
+2026-01-27 21:24:46,904 | INFO | Optimized threshold for 'Novella': 0.502
+2026-01-27 21:24:47,094 | INFO | Optimized threshold for 'Novels': 0.655
+2026-01-27 21:24:47,271 | INFO | Optimized threshold for 'Nutrition': 0.842
+2026-01-27 21:24:47,472 | INFO | Optimized threshold for 'Occult': 0.451
+2026-01-27 21:24:47,655 | INFO | Optimized threshold for 'Outdoors': 0.300
+2026-01-27 21:24:47,843 | INFO | Optimized threshold for 'Own': 0.300
+2026-01-27 21:24:48,035 | INFO | Optimized threshold for 'Paganism': 0.300
+2026-01-27 21:24:48,211 | INFO | Optimized threshold for 'Pakistan': 0.511
+2026-01-27 21:24:48,392 | INFO | Optimized threshold for 'Palaeontology': 0.300
+2026-01-27 21:24:48,566 | INFO | Optimized threshold for 'Paranormal': 0.850
+2026-01-27 21:24:48,741 | INFO | Optimized threshold for 'Paranormal Romance': 0.816
+2026-01-27 21:24:48,923 | INFO | Optimized threshold for 'Parenting': 0.782
+2026-01-27 21:24:49,101 | INFO | Optimized threshold for 'Personal Development': 0.850
+2026-01-27 21:24:49,278 | INFO | Optimized threshold for 'Personal Finance': 0.782
+2026-01-27 21:24:49,455 | INFO | Optimized threshold for 'Philosophy': 0.850
+2026-01-27 21:24:49,632 | INFO | Optimized threshold for 'Photography': 0.324
+2026-01-27 21:24:49,810 | INFO | Optimized threshold for 'Physics': 0.697
+2026-01-27 21:24:49,989 | INFO | Optimized threshold for 'Picture Books': 0.850
+2026-01-27 21:24:50,163 | INFO | Optimized threshold for 'Pirates': 0.300
+2026-01-27 21:24:50,339 | INFO | Optimized threshold for 'Plantagenet': 0.163
+2026-01-27 21:24:50,517 | INFO | Optimized threshold for 'Plays': 0.850
+2026-01-27 21:24:50,704 | INFO | Optimized threshold for 'Poetry': 0.748
+2026-01-27 21:24:50,887 | INFO | Optimized threshold for 'Poland': 0.519
+2026-01-27 21:24:51,066 | INFO | Optimized threshold for 'Police': 0.300
+2026-01-27 21:24:51,253 | INFO | Optimized threshold for 'Polish Literature': 0.468
+2026-01-27 21:24:51,431 | INFO | Optimized threshold for 'Political Science': 0.833
+2026-01-27 21:24:51,610 | INFO | Optimized threshold for 'Politics': 0.833
+2026-01-27 21:24:51,780 | INFO | Optimized threshold for 'Polyamory': 0.300
+2026-01-27 21:24:51,955 | INFO | Optimized threshold for 'Polygamy': 0.300
+2026-01-27 21:24:52,131 | INFO | Optimized threshold for 'Pop Culture': 0.300
+2026-01-27 21:24:52,314 | INFO | Optimized threshold for 'Popular Science': 0.782
+2026-01-27 21:24:52,521 | INFO | Optimized threshold for 'Portugal': 0.595
+2026-01-27 21:24:52,715 | INFO | Optimized threshold for 'Portuguese Literature': 0.655
+2026-01-27 21:24:52,891 | INFO | Optimized threshold for 'Post Apocalyptic': 0.782
+2026-01-27 21:24:53,064 | INFO | Optimized threshold for 'Poverty': 0.300
+2026-01-27 21:24:53,239 | INFO | Optimized threshold for 'Prayer': 0.494
+2026-01-27 21:24:53,422 | INFO | Optimized threshold for 'Prehistoric': 0.078
+2026-01-27 21:24:53,614 | INFO | Optimized threshold for 'Prehistory': 0.300
+2026-01-27 21:24:53,784 | INFO | Optimized threshold for 'Presidents': 0.782
+2026-01-27 21:24:53,965 | INFO | Optimized threshold for 'Princesses': 0.300
+2026-01-27 21:24:54,144 | INFO | Optimized threshold for 'Productivity': 0.842
+2026-01-27 21:24:54,336 | INFO | Optimized threshold for 'Programming': 0.300
+2026-01-27 21:24:54,523 | INFO | Optimized threshold for 'Prostitution': 0.300
+2026-01-27 21:24:54,692 | INFO | Optimized threshold for 'Psychiatry': 0.300
+2026-01-27 21:24:54,867 | INFO | Optimized threshold for 'Psychoanalysis': 0.714
+2026-01-27 21:24:55,047 | INFO | Optimized threshold for 'Psychological Thriller': 0.638
+2026-01-27 21:24:55,224 | INFO | Optimized threshold for 'Psychology': 0.791
+2026-01-27 21:24:55,429 | INFO | Optimized threshold for 'Pulp': 0.300
+2026-01-27 21:24:55,616 | INFO | Optimized threshold for 'Punk': 0.300
+2026-01-27 21:24:55,799 | INFO | Optimized threshold for 'Queer': 0.765
+2026-01-27 21:24:55,975 | INFO | Optimized threshold for 'Rabbits': 0.300
+2026-01-27 21:24:56,151 | INFO | Optimized threshold for 'Race': 0.833
+2026-01-27 21:24:56,332 | INFO | Optimized threshold for 'Read For School': 0.528
+2026-01-27 21:24:56,512 | INFO | Optimized threshold for 'Realistic Fiction': 0.816
+2026-01-27 21:24:56,692 | INFO | Optimized threshold for 'Reference': 0.697
+2026-01-27 21:24:56,868 | INFO | Optimized threshold for 'Regency': 0.833
+2026-01-27 21:24:57,044 | INFO | Optimized threshold for 'Regency Romance': 0.300
+2026-01-27 21:24:57,218 | INFO | Optimized threshold for 'Relationships': 0.689
+2026-01-27 21:24:57,400 | INFO | Optimized threshold for 'Religion': 0.825
+2026-01-27 21:24:57,580 | INFO | Optimized threshold for 'Research': 0.300
+2026-01-27 21:24:57,758 | INFO | Optimized threshold for 'Retellings': 0.706
+2026-01-27 21:24:57,933 | INFO | Optimized threshold for 'Reverse Harem': 0.300
+2026-01-27 21:24:58,110 | INFO | Optimized threshold for 'Robots': 0.300
+2026-01-27 21:24:58,286 | INFO | Optimized threshold for 'Rock N Roll': 0.300
+2026-01-27 21:24:58,472 | INFO | Optimized threshold for 'Roman': 0.740
+2026-01-27 21:24:58,653 | INFO | Optimized threshold for 'Romance': 0.714
+2026-01-27 21:24:58,831 | INFO | Optimized threshold for 'Romania': 0.300
+2026-01-27 21:24:59,012 | INFO | Optimized threshold for 'Romantic': 0.018
+2026-01-27 21:24:59,207 | INFO | Optimized threshold for 'Romantic Suspense': 0.434
+2026-01-27 21:24:59,389 | INFO | Optimized threshold for 'Romanticism': 0.300
+2026-01-27 21:24:59,568 | INFO | Optimized threshold for 'Russia': 0.400
+2026-01-27 21:24:59,749 | INFO | Optimized threshold for 'Russian History': 0.443
+2026-01-27 21:24:59,923 | INFO | Optimized threshold for 'Russian Literature': 0.731
+2026-01-27 21:25:00,124 | INFO | Optimized threshold for 'Russian Revolution': 0.300
+2026-01-27 21:25:00,306 | INFO | Optimized threshold for 'Rwanda': 0.171
+2026-01-27 21:25:00,481 | INFO | Optimized threshold for 'Scandinavian Literature': 0.816
+2026-01-27 21:25:00,662 | INFO | Optimized threshold for 'School': 0.740
+2026-01-27 21:25:00,848 | INFO | Optimized threshold for 'School Stories': 0.300
+2026-01-27 21:25:01,030 | INFO | Optimized threshold for 'Science': 0.850
+2026-01-27 21:25:01,206 | INFO | Optimized threshold for 'Science Fiction': 0.774
+2026-01-27 21:25:01,383 | INFO | Optimized threshold for 'Science Fiction Fantasy': 0.833
+2026-01-27 21:25:01,556 | INFO | Optimized threshold for 'Science Fiction Romance': 0.300
+2026-01-27 21:25:01,735 | INFO | Optimized threshold for 'Scotland': 0.485
+2026-01-27 21:25:01,915 | INFO | Optimized threshold for 'Seinen': 0.300
+2026-01-27 21:25:02,096 | INFO | Optimized threshold for 'Self Help': 0.850
+2026-01-27 21:25:02,276 | INFO | Optimized threshold for 'Serbian Literature': 0.300
+2026-01-27 21:25:02,449 | INFO | Optimized threshold for 'Sexuality': 0.612
+2026-01-27 21:25:02,621 | INFO | Optimized threshold for 'Shapeshifters': 0.366
+2026-01-27 21:25:02,805 | INFO | Optimized threshold for 'Shojo': 0.300
+2026-01-27 21:25:02,978 | INFO | Optimized threshold for 'Short Stories': 0.850
+2026-01-27 21:25:03,164 | INFO | Optimized threshold for 'Short Story Collection': 0.300
+2026-01-27 21:25:03,358 | INFO | Optimized threshold for 'Sierra Leone': 0.300
+2026-01-27 21:25:03,553 | INFO | Optimized threshold for 'Singularity': 0.300
+2026-01-27 21:25:03,745 | INFO | Optimized threshold for 'Skepticism': 0.324
+2026-01-27 21:25:03,932 | INFO | Optimized threshold for 'Soccer': 0.300
+2026-01-27 21:25:04,105 | INFO | Optimized threshold for 'Social Issues': 0.300
+2026-01-27 21:25:04,285 | INFO | Optimized threshold for 'Social Justice': 0.816
+2026-01-27 21:25:04,465 | INFO | Optimized threshold for 'Social Media': 0.027
+2026-01-27 21:25:04,644 | INFO | Optimized threshold for 'Social Science': 0.300
+2026-01-27 21:25:04,821 | INFO | Optimized threshold for 'Social Work': 0.300
+2026-01-27 21:25:04,996 | INFO | Optimized threshold for 'Society': 0.536
+2026-01-27 21:25:05,175 | INFO | Optimized threshold for 'Sociology': 0.748
+2026-01-27 21:25:05,353 | INFO | Optimized threshold for 'Software': 0.300
+2026-01-27 21:25:05,533 | INFO | Optimized threshold for 'South Africa': 0.833
+2026-01-27 21:25:05,759 | INFO | Optimized threshold for 'Southern': 0.765
+2026-01-27 21:25:05,963 | INFO | Optimized threshold for 'Southern Gothic': 0.383
+2026-01-27 21:25:06,156 | INFO | Optimized threshold for 'Space': 0.850
+2026-01-27 21:25:06,339 | INFO | Optimized threshold for 'Space Opera': 0.816
+2026-01-27 21:25:06,527 | INFO | Optimized threshold for 'Spain': 0.833
+2026-01-27 21:25:06,707 | INFO | Optimized threshold for 'Spanish Civil War': 0.300
+2026-01-27 21:25:06,880 | INFO | Optimized threshold for 'Spanish Literature': 0.825
+2026-01-27 21:25:07,052 | INFO | Optimized threshold for 'Speculative Fiction': 0.485
+2026-01-27 21:25:07,230 | INFO | Optimized threshold for 'Spirituality': 0.850
+2026-01-27 21:25:07,409 | INFO | Optimized threshold for 'Splatterpunk': 0.300
+2026-01-27 21:25:07,592 | INFO | Optimized threshold for 'Sports': 0.545
+2026-01-27 21:25:07,784 | INFO | Optimized threshold for 'Sports Romance': 0.300
+2026-01-27 21:25:07,967 | INFO | Optimized threshold for 'Spy Thriller': 0.833
+2026-01-27 21:25:08,145 | INFO | Optimized threshold for 'Star Trek': 0.300
+2026-01-27 21:25:08,324 | INFO | Optimized threshold for 'Star Wars': 0.300
+2026-01-27 21:25:08,500 | INFO | Optimized threshold for 'Steampunk': 0.511
+2026-01-27 21:25:08,676 | INFO | Optimized threshold for 'Storytime': 0.825
+2026-01-27 21:25:08,857 | INFO | Optimized threshold for 'Street Art': 0.300
+2026-01-27 21:25:09,028 | INFO | Optimized threshold for 'Sudan': 0.714
+2026-01-27 21:25:09,205 | INFO | Optimized threshold for 'Superheroes': 0.035
+2026-01-27 21:25:09,384 | INFO | Optimized threshold for 'Superman': 0.300
+2026-01-27 21:25:09,564 | INFO | Optimized threshold for 'Supernatural': 0.842
+2026-01-27 21:25:09,741 | INFO | Optimized threshold for 'Surreal': 0.300
+2026-01-27 21:25:09,920 | INFO | Optimized threshold for 'Survival': 0.842
+2026-01-27 21:25:10,100 | INFO | Optimized threshold for 'Suspense': 0.825
+2026-01-27 21:25:10,283 | INFO | Optimized threshold for 'Sustainability': 0.850
+2026-01-27 21:25:10,459 | INFO | Optimized threshold for 'Sweden': 0.300
+2026-01-27 21:25:10,672 | INFO | Optimized threshold for 'Swedish Literature': 0.112
+2026-01-27 21:25:10,926 | INFO | Optimized threshold for 'Sword and Sorcery': 0.300
+2026-01-27 21:25:11,122 | INFO | Optimized threshold for 'Taoism': 0.044
+2026-01-27 21:25:11,300 | INFO | Optimized threshold for 'Tarot': 0.300
+2026-01-27 21:25:11,481 | INFO | Optimized threshold for 'Tasmania': 0.300
+2026-01-27 21:25:11,655 | INFO | Optimized threshold for 'Tea': 0.300
+2026-01-27 21:25:11,828 | INFO | Optimized threshold for 'Teaching': 0.375
+2026-01-27 21:25:11,997 | INFO | Optimized threshold for 'Technical': 0.300
+2026-01-27 21:25:12,171 | INFO | Optimized threshold for 'Technology': 0.816
+2026-01-27 21:25:12,345 | INFO | Optimized threshold for 'Teen': 0.825
+2026-01-27 21:25:12,523 | INFO | Optimized threshold for 'Terrorism': 0.782
+2026-01-27 21:25:12,698 | INFO | Optimized threshold for 'Textbooks': 0.300
+2026-01-27 21:25:12,885 | INFO | Optimized threshold for 'The United States Of America': 0.300
+2026-01-27 21:25:13,055 | INFO | Optimized threshold for 'The World': 0.300
+2026-01-27 21:25:13,253 | INFO | Optimized threshold for 'Theatre': 0.842
+2026-01-27 21:25:13,428 | INFO | Optimized threshold for 'Thelema': 0.300
+2026-01-27 21:25:13,601 | INFO | Optimized threshold for 'Theology': 0.816
+2026-01-27 21:25:13,777 | INFO | Optimized threshold for 'Theory': 0.816
+2026-01-27 21:25:13,952 | INFO | Optimized threshold for 'Thriller': 0.782
+2026-01-27 21:25:14,132 | INFO | Optimized threshold for 'Time Travel': 0.629
+2026-01-27 21:25:14,311 | INFO | Optimized threshold for 'Tragedy': 0.300
+2026-01-27 21:25:14,481 | INFO | Optimized threshold for 'Trains': 0.300
+2026-01-27 21:25:14,657 | INFO | Optimized threshold for 'Transgender': 0.300
+2026-01-27 21:25:14,835 | INFO | Optimized threshold for 'Transport': 0.300
+2026-01-27 21:25:15,017 | INFO | Optimized threshold for 'Travel': 0.799
+2026-01-27 21:25:15,198 | INFO | Optimized threshold for 'Travelogue': 0.027
+2026-01-27 21:25:15,369 | INFO | Optimized threshold for 'True Crime': 0.816
+2026-01-27 21:25:15,550 | INFO | Optimized threshold for 'True Story': 0.010
+2026-01-27 21:25:15,736 | INFO | Optimized threshold for 'Tudor Period': 0.426
+2026-01-27 21:25:15,906 | INFO | Optimized threshold for 'Turkish': 0.612
+2026-01-27 21:25:16,080 | INFO | Optimized threshold for 'Turkish Literature': 0.706
+2026-01-27 21:25:16,266 | INFO | Optimized threshold for 'Tv': 0.300
+2026-01-27 21:25:16,454 | INFO | Optimized threshold for 'Ukraine': 0.300
+2026-01-27 21:25:16,628 | INFO | Optimized threshold for 'Unfinished': 0.477
+2026-01-27 21:25:16,806 | INFO | Optimized threshold for 'Unicorns': 0.300
+2026-01-27 21:25:16,985 | INFO | Optimized threshold for 'United States': 0.300
+2026-01-27 21:25:17,164 | INFO | Optimized threshold for 'Urban': 0.300
+2026-01-27 21:25:17,344 | INFO | Optimized threshold for 'Urban Fantasy': 0.825
+2026-01-27 21:25:17,521 | INFO | Optimized threshold for 'Urban Planning': 0.300
+2026-01-27 21:25:17,699 | INFO | Optimized threshold for 'Urbanism': 0.300
+2026-01-27 21:25:17,878 | INFO | Optimized threshold for 'Us Presidents': 0.300
+2026-01-27 21:25:18,063 | INFO | Optimized threshold for 'Utopia': 0.300
+2026-01-27 21:25:18,255 | INFO | Optimized threshold for 'Vampires': 0.842
+2026-01-27 21:25:18,431 | INFO | Optimized threshold for 'Vegan': 0.782
+2026-01-27 21:25:18,604 | INFO | Optimized threshold for 'Vegetarian': 0.578
+2026-01-27 21:25:18,796 | INFO | Optimized threshold for 'Victorian': 0.833
+2026-01-27 21:25:18,972 | INFO | Optimized threshold for 'Video Games': 0.300
+2026-01-27 21:25:19,148 | INFO | Optimized threshold for 'War': 0.791
+2026-01-27 21:25:19,317 | INFO | Optimized threshold for 'Weird Fiction': 0.300
+2026-01-27 21:25:19,496 | INFO | Optimized threshold for 'Weird West': 0.300
+2026-01-27 21:25:19,673 | INFO | Optimized threshold for 'Werewolves': 0.808
+2026-01-27 21:25:19,846 | INFO | Optimized threshold for 'Westerns': 0.706
+2026-01-27 21:25:20,024 | INFO | Optimized threshold for 'Wicca': 0.300
+2026-01-27 21:25:20,201 | INFO | Optimized threshold for 'Wildlife': 0.300
+2026-01-27 21:25:20,379 | INFO | Optimized threshold for 'Witchcraft': 0.300
+2026-01-27 21:25:20,553 | INFO | Optimized threshold for 'Witches': 0.680
+2026-01-27 21:25:20,729 | INFO | Optimized threshold for 'Wolves': 0.300
+2026-01-27 21:25:20,900 | INFO | Optimized threshold for 'Womens': 0.655
+2026-01-27 21:25:21,078 | INFO | Optimized threshold for 'Womens Fiction': 0.010
+2026-01-27 21:25:21,263 | INFO | Optimized threshold for 'World History': 0.069
+2026-01-27 21:25:21,443 | INFO | Optimized threshold for 'World War I': 0.300
+2026-01-27 21:25:21,621 | INFO | Optimized threshold for 'World War II': 0.842
+2026-01-27 21:25:21,797 | INFO | Optimized threshold for 'Writing': 0.697
+2026-01-27 21:25:21,979 | INFO | Optimized threshold for 'Young Adult': 0.791
+2026-01-27 21:25:22,154 | INFO | Optimized threshold for 'Young Adult Contemporary': 0.358
+2026-01-27 21:25:22,329 | INFO | Optimized threshold for 'Young Adult Fantasy': 0.850
+2026-01-27 21:25:22,504 | INFO | Optimized threshold for 'Young Adult Paranormal': 0.300
+2026-01-27 21:25:22,675 | INFO | Optimized threshold for 'Young Adult Romance': 0.621
+2026-01-27 21:25:22,858 | INFO | Optimized threshold for 'Young Readers': 0.300
+2026-01-27 21:25:23,031 | INFO | Optimized threshold for 'Zen': 0.349
+2026-01-27 21:25:23,208 | INFO | Optimized threshold for 'Zimbabwe': 0.300
+2026-01-27 21:25:23,385 | INFO | Optimized threshold for 'Zombies': 0.663
+2026-01-27 21:25:23,566 | INFO | Optimized thresholds saved to: models/optimized_thresholds.csv
+2026-01-27 21:25:23,649 | INFO | =============================================
+2026-01-27 21:25:23,650 | INFO | FINAL OPTIMIZED MICRO-F1 SCORE: 0.6059
+2026-01-27 21:25:23,650 | INFO | =============================================
+2026-01-27 21:25:23,650 | INFO | Detailed classification report:
+2026-01-27 21:25:23,707 | INFO | 
+                              precision    recall  f1-score   support
+
+                12th Century       0.00      0.00      0.00         0
+                15th Century       0.00      0.00      0.00         1
+                16th Century       0.00      0.00      0.00         0
+                17th Century       0.02      1.00      0.04         1
+                18th Century       0.01      0.67      0.02         3
+                19th Century       0.35      0.81      0.49        16
+                20th Century       0.42      0.45      0.43        11
+                21st Century       0.14      0.20      0.17         5
+                       Abuse       0.31      0.44      0.36         9
+                    Academia       0.00      0.00      0.00         0
+                    Academic       0.00      0.00      0.00         0
+                      Action       0.52      0.64      0.57        22
+                    Activism       1.00      1.00      1.00         1
+                        Adhd       0.00      0.00      0.00         0
+                    Adoption       0.05      1.00      0.10         1
+                       Adult       0.36      0.64      0.46       143
+               Adult Fiction       0.28      0.62      0.38        48
+                   Adventure       0.47      0.67      0.56       126
+                      Africa       0.74      0.91      0.82        22
+            African American       0.50      0.73      0.59        11
+ African American Literature       0.00      0.00      0.00         0
+          African Literature       0.20      1.00      0.33         1
+                 Agriculture       0.00      0.00      0.00         0
+                     Alchemy       0.00      0.00      0.00         1
+                     Algeria       0.00      0.00      0.00         0
+                      Aliens       0.07      0.71      0.13         7
+           Alternate History       0.14      0.20      0.17         5
+          Alternate Universe       0.00      0.00      0.00         0
+                      Amazon       0.20      0.12      0.15         8
+                    American       0.44      0.56      0.49        43
+          American Civil War       0.00      0.00      0.00         0
+            American History       0.57      0.75      0.65        16
+         American Revolution       1.00      1.00      1.00         1
+  American Revolutionary War       0.00      0.00      0.00         0
+                   Americana       0.00      0.00      0.00         0
+                       Amish       1.00      0.75      0.86         4
+                   Anarchism       0.00      0.00      0.00         0
+                     Ancient       1.00      1.00      1.00         1
+             Ancient History       0.00      0.00      0.00         0
+                      Angels       0.40      0.40      0.40        10
+              Animal Fiction       1.00      1.00      1.00         1
+                     Animals       0.64      0.77      0.70        30
+                 Anthologies       0.17      0.50      0.25         2
+                Anthropology       0.67      0.25      0.36         8
+                 Anti Racist       1.00      0.50      0.67         4
+                 Apocalyptic       0.02      0.67      0.05         3
+                 Archaeology       0.00      0.00      0.00         0
+                Architecture       0.00      0.00      0.00         3
+                         Art       0.56      0.45      0.50        11
+                  Art Design       0.00      0.00      0.00         0
+                 Art History       0.67      1.00      0.80         2
+                   Arthurian       0.50      1.00      0.67         2
+     Artificial Intelligence       0.00      0.00      0.00         0
+                        Asia       0.53      0.73      0.62        22
+            Asian Literature       0.40      0.33      0.36         6
+                   Astrology       0.00      0.00      0.00         0
+                   Astronomy       0.75      1.00      0.86         3
+                     Atheism       0.50      1.00      0.67         6
+                   Audiobook       0.35      0.70      0.47       242
+                   Australia       0.75      0.75      0.75         4
+  Autistic Spectrum Disorder       1.00      0.50      0.67         2
+               Autobiography       0.33      0.74      0.46        35
+                    Aviation       0.00      0.00      0.00         2
+                        BDSM       0.50      0.43      0.46         7
+              Bande Dessinée       0.00      0.00      0.00         0
+                Banned Books       0.01      0.33      0.03         3
+                    Baseball       1.00      0.67      0.80         3
+                  Basketball       0.00      0.00      0.00         0
+                      Batman       0.00      0.00      0.00         0
+        Beauty and The Beast       0.00      0.00      0.00         0
+            Biblical Fiction       0.00      0.00      0.00         0
+                   Biography       0.61      0.76      0.68       127
+            Biography Memoir       0.29      0.84      0.43        38
+                     Biology       0.50      0.86      0.63         7
+                       Birds       0.00      0.00      0.00         0
+             Bizarro Fiction       0.02      1.00      0.05         1
+             Boarding School       0.00      0.00      0.00         0
+                   Book Club       0.37      0.40      0.38        25
+           Books About Books       0.62      0.50      0.56        10
+                    Botswana       0.00      0.00      0.00         1
+                       Brain       1.00      1.00      1.00         1
+                      Brazil       0.00      0.00      0.00         0
+          British Literature       0.34      0.59      0.43        27
+                    Buddhism       0.60      0.50      0.55         6
+                    Buisness       0.42      0.91      0.57        11
+                    Business       0.83      0.88      0.86        77
+                      Canada       1.00      0.22      0.36         9
+         Canadian Literature       0.00      0.00      0.00         0
+                    Catholic       0.03      1.00      0.05         1
+                        Cats       0.43      0.60      0.50         5
+               Chapter Books       0.00      0.00      0.00         0
+                   Chemistry       1.00      1.00      1.00         1
+                   Chick Lit       0.39      0.66      0.49        44
+                   Childrens       0.65      0.82      0.73       106
+          Childrens Classics       0.00      0.00      0.00         0
+                       China       0.43      0.69      0.53        13
+          Chinese Literature       0.00      0.00      0.00         0
+                   Christian       0.62      0.66      0.64        44
+           Christian Fantasy       0.02      1.00      0.05         1
+           Christian Fiction       0.43      0.30      0.35        10
+Christian Historical Fiction       0.00      0.00      0.00         0
+            Christian Living       0.55      0.67      0.60         9
+       Christian Non Fiction       0.05      0.50      0.09         2
+           Christian Romance       0.00      0.00      0.00         0
+                Christianity       0.53      0.72      0.61        25
+                   Christmas       1.00      0.25      0.40         4
+                      Church       1.00      0.25      0.40         4
+                      Cities       0.00      0.00      0.00         0
+                   Civil War       0.67      1.00      0.80         4
+          Classic Literature       0.04      1.00      0.08         1
+             Classical Music       0.00      0.00      0.00         0
+                    Classics       0.74      0.76      0.75       352
+               Clean Romance       0.00      0.00      0.00         0
+              Climate Change       0.50      0.50      0.50         2
+      Climate Change Fiction       0.00      0.00      0.00         0
+                 Collections       0.04      0.50      0.08         2
+                     College       0.20      0.60      0.30         5
+                    Comedian       0.00      0.00      0.00         0
+                      Comedy       0.59      0.52      0.55        33
+                  Comic Book       0.67      0.50      0.57         4
+                Comic Strips       0.20      1.00      0.33         1
+                      Comics       1.00      0.58      0.74        12
+               Coming Of Age       0.21      0.44      0.29        18
+               Communication       0.67      0.40      0.50         5
+            Computer Science       0.08      1.00      0.14         1
+         Conspiracy Theories       0.08      1.00      0.15         1
+                Contemporary       0.54      0.60      0.57       231
+        Contemporary Romance       0.41      0.69      0.51        35
+                   Cookbooks       0.67      1.00      0.80         2
+                     Cooking       0.57      1.00      0.73         4
+                 Counselling       1.00      1.00      1.00         1
+                    Counting       0.00      0.00      0.00         1
+                Cozy Mystery       0.20      0.50      0.29         2
+                      Crafts       0.00      0.00      0.00         0
+                       Crime       0.68      0.90      0.77       124
+                   Criticism       0.00      0.00      0.00         1
+              Cthulhu Mythos       0.00      0.00      0.00         0
+                    Culinary       1.00      1.00      1.00         1
+                       Cults       0.00      0.00      0.00         0
+                    Cultural       0.03      0.50      0.05         4
+                   Cyberpunk       0.30      0.60      0.40         5
+                     Cycling       0.00      0.00      0.00         0
+            Czech Literature       0.50      0.33      0.40         3
+                      Danish       0.00      0.00      0.00         0
+                        Dark       0.50      0.18      0.27        11
+                Dark Fantasy       0.09      0.20      0.12         5
+                   Dc Comics       0.00      0.00      0.00         0
+                       Death       1.00      0.50      0.67         4
+                      Demons       0.03      1.00      0.06         2
+                     Denmark       0.67      1.00      0.80         2
+                      Design       0.67      0.80      0.73         5
+                   Detective       0.40      0.64      0.49        22
+                       Diary       0.00      0.00      0.00         0
+                       Diets       0.00      0.00      0.00         0
+                   Dinosaurs       1.00      1.00      1.00         1
+                  Disability       1.00      0.50      0.67         2
+                  Divination       0.00      0.00      0.00         0
+                     Divorce       0.00      0.00      0.00         0
+                        Dogs       0.20      1.00      0.33         2
+                 Dragonlance       0.00      0.00      0.00         0
+                     Dragons       0.30      0.64      0.41        11
+                       Drama       0.65      0.44      0.53        70
+        Dungeons and Dragons       0.00      0.00      0.00         0
+            Dutch Literature       0.00      0.00      0.00         0
+                    Dystopia       0.44      0.74      0.55        57
+                     Ecology       0.20      1.00      0.33         1
+                   Economics       0.59      0.85      0.70        26
+                   Education       0.27      0.61      0.37        18
+                       Egypt       0.50      1.00      0.67         2
+         Egyptian Literature       0.00      0.00      0.00         0
+                       Elves       0.00      0.00      0.00         0
+                     Emotion       0.00      0.00      0.00         0
+                 Engineering       0.10      1.00      0.18         1
+          English Literature       0.00      0.00      0.00         0
+            Entrepreneurship       0.61      0.85      0.71        13
+                 Environment       0.75      0.75      0.75        12
+                        Epic       0.40      0.13      0.20        15
+                Epic Fantasy       0.72      0.84      0.78        25
+              Erotic Romance       0.40      0.50      0.44         4
+                     Erotica       0.40      0.67      0.50        18
+                   Espionage       0.53      0.80      0.64        10
+                      Essays       0.45      0.42      0.43        24
+                    Ethiopia       0.00      0.00      0.00         2
+                    Eugenics       0.00      0.00      0.00         0
+            European History       0.05      0.50      0.08         2
+         European Literature       0.00      0.00      0.00         1
+                   Evolution       0.57      0.80      0.67         5
+                         Fae       1.00      0.70      0.82        10
+                     Fairies       0.67      1.00      0.80         2
+       Fairy Tale Retellings       0.00      0.00      0.00         0
+                 Fairy Tales       0.43      0.43      0.43         7
+                       Faith       0.50      0.71      0.59        17
+                      Family       0.50      0.38      0.43        16
+                 Fan Fiction       0.00      0.00      0.00         0
+                     Fantasy       0.71      0.83      0.77       371
+             Fantasy Romance       1.00      0.33      0.50         3
+                   Far Right       0.00      0.00      0.00         0
+                         Fat       0.00      0.00      0.00         0
+              Fat Acceptance       0.00      0.00      0.00         0
+                 Fat Studies       0.00      0.00      0.00         0
+              Female Authors       0.00      0.00      0.00         1
+                    Feminism       0.65      0.62      0.64        24
+                 Femme Femme       1.00      0.50      0.67         2
+                     Fiction       0.86      0.92      0.89       974
+                    Fighters       0.00      0.00      0.00         0
+                        Film       0.33      1.00      0.50         1
+                     Finance       0.59      0.83      0.69        12
+          Finnish Literature       0.00      0.00      0.00         0
+                     Fitness       1.00      1.00      1.00         1
+               Flash Fiction       0.00      0.00      0.00         0
+                  Folk Tales       0.00      0.00      0.00         1
+                    Folklore       0.00      0.00      0.00         0
+                        Food       0.78      0.70      0.74        10
+                Food Writing       0.00      0.00      0.00         0
+              Food and Drink       0.00      0.00      0.00         0
+                      Foodie       0.00      0.00      0.00         0
+                    Football       0.00      0.00      0.00         0
+            Forgotten Realms       0.00      0.00      0.00         0
+                   Fostering       0.00      0.00      0.00         0
+                      France       0.86      0.60      0.71        30
+           French Literature       0.67      0.91      0.77        11
+           French Revolution       0.00      0.00      0.00         0
+                    Futurism       0.00      0.00      0.00         0
+                  Futuristic       0.00      0.00      0.00         0
+                       Games       1.00      1.00      1.00         1
+                      Gaming       1.00      1.00      1.00         1
+                   Gardening       0.20      1.00      0.33         1
+                         Gay       1.00      0.50      0.67         2
+                 Gay Fiction       0.00      0.00      0.00         0
+                      Gender       0.40      1.00      0.57         2
+              Gender Studies       0.67      1.00      0.80         2
+                    Genetics       0.00      0.00      0.00         0
+                   Geography       1.00      0.50      0.67         2
+                     Geology       0.00      0.00      0.00         0
+           German Literature       0.57      1.00      0.73         8
+                     Germany       0.40      0.57      0.47         7
+                       Ghana       0.00      0.00      0.00         0
+               Ghost Stories       0.00      0.00      0.00         0
+                      Ghosts       0.08      0.33      0.13         3
+              Global Warming       0.00      0.00      0.00         0
+                         God       0.00      0.00      0.00         0
+                      Gothic       0.57      0.53      0.55        15
+                  Government       0.00      0.00      0.00         0
+              Graphic Novels       0.90      0.64      0.75        14
+       Graphic Novels Comics       1.00      0.71      0.83         7
+                      Greece       0.00      0.00      0.00         0
+             Greek Mythology       0.40      1.00      0.57         4
+                   Guidebook       0.00      0.00      0.00         0
+                   Halloween       0.14      0.50      0.22         2
+        Hard Science Fiction       0.00      0.00      0.00         1
+                      Health       0.56      0.74      0.64        19
+                 Health Care       0.00      0.00      0.00         0
+              Heroic Fantasy       0.00      0.00      0.00         0
+                High Fantasy       0.65      0.90      0.76        31
+                 High School       0.29      0.40      0.33         5
+                    Hinduism       0.00      0.00      0.00         0
+                     Hip Hop       0.00      0.00      0.00         0
+                  Historical       0.56      0.67      0.61       160
+          Historical Fantasy       0.00      0.00      0.00         1
+          Historical Fiction       0.76      0.72      0.74       252
+          Historical Mystery       0.67      0.67      0.67         3
+          Historical Romance       0.53      0.89      0.67         9
+                     History       0.65      0.76      0.70       150
+          History Of Science       1.00      1.00      1.00         1
+                      Hockey       0.00      0.00      0.00         0
+                     Holiday       1.00      1.00      1.00         1
+                   Holocaust       0.55      0.79      0.65        14
+              Home Economics       0.00      0.00      0.00         0
+                      Horror       0.38      0.66      0.48        86
+                Horse Racing       0.00      0.00      0.00         0
+                      Horses       1.00      1.00      1.00         2
+                      How To       0.33      0.50      0.40         6
+                 Hugo Awards       0.12      1.00      0.22         1
+                       Humor       0.56      0.75      0.64       105
+        Hungarian Literature       0.00      0.00      0.00         0
+                     Hungary       0.00      0.00      0.00         0
+                     Illness       0.00      0.00      0.00         0
+                       India       0.76      0.89      0.82        18
+           Indian Literature       0.69      0.75      0.72        12
+       Indonesian Literature       0.00      0.00      0.00         0
+               Inspirational       0.33      0.43      0.37        30
+               International       0.00      0.00      0.00         1
+   International Development       0.00      0.00      0.00         0
+     International Relations       0.00      0.00      0.00         0
+                    Internet       1.00      1.00      1.00         1
+                        Iran       1.00      0.75      0.86         4
+                     Ireland       1.00      0.60      0.75         5
+            Irish Literature       1.00      0.40      0.57         5
+                       Islam       1.00      0.67      0.80         9
+                      Israel       1.00      0.67      0.80         3
+          Italian Literature       0.60      0.75      0.67         4
+                       Italy       0.83      0.62      0.71         8
+                       Japan       0.83      0.79      0.81        19
+         Japanese Literature       0.46      0.75      0.57         8
+                      Jewish       0.71      0.83      0.77         6
+                       Josei       0.00      0.00      0.00         0
+                     Journal       0.00      0.00      0.00         0
+                  Journaling       1.00      1.00      1.00         1
+                  Journalism       0.60      0.38      0.46         8
+                     Judaism       0.00      0.00      0.00         0
+                    Juvenile       0.50      0.33      0.40         3
+                       Kenya       0.00      0.00      0.00         0
+                        Kids       1.00      0.25      0.40         4
+                        LGBT       0.38      0.30      0.34        33
+                    Language       1.00      1.00      1.00         4
+              Latin American       0.25      1.00      0.40         1
+   Latin American Literature       0.00      0.00      0.00         0
+                         Law       0.40      0.67      0.50         3
+                         Lds       0.40      0.50      0.44         4
+                 Lds Fiction       0.00      0.00      0.00         1
+                  Leadership       0.54      0.86      0.67        29
+                     Lebanon       0.00      0.00      0.00         0
+              Legal Thriller       0.75      0.43      0.55         7
+                     Lesbian       1.00      0.33      0.50         3
+             Lesbian Romance       1.00      0.50      0.67         2
+                     Liberia       0.00      0.00      0.00         1
+                 Light Novel       1.00      1.00      1.00         1
+                 Linguistics       0.75      0.75      0.75         4
+          Literary Criticism       0.08      0.50      0.14         2
+            Literary Fiction       0.37      0.53      0.44        66
+                  Literature       0.62      0.64      0.63       177
+                       Logic       0.00      0.00      0.00         0
+                        Love       0.06      0.43      0.11         7
+               Love Inspired       0.00      0.00      0.00         0
+    Love Inspired Historical       0.00      0.00      0.00         0
+      Love Inspired Suspense       0.00      0.00      0.00         0
+                  Love Story       1.00      0.33      0.50         3
+                Lovecraftian       0.00      0.00      0.00         0
+                 M F Romance       0.06      0.33      0.11         3
+            M M Contemporary       0.00      0.00      0.00         0
+                 M M Romance       0.16      0.43      0.23         7
+                       Magic       0.49      0.82      0.61        61
+             Magical Realism       0.44      0.41      0.42        27
+                      Malawi       0.00      0.00      0.00         0
+                  Management       0.52      0.86      0.65        14
+                       Manga       0.17      1.00      0.29         1
+                     Marathi       0.50      1.00      0.67         1
+                    Maritime       0.00      0.00      0.00         0
+                    Marriage       1.00      0.60      0.75         5
+                Martial Arts       0.00      0.00      0.00         0
+                 Mathematics       0.14      1.00      0.25         1
+                   Mauritius       0.00      0.00      0.00         0
+                Media Tie In       0.00      0.00      0.00         2
+                     Medical       0.62      0.89      0.73         9
+                    Medicine       1.00      0.62      0.76        13
+                    Medieval       0.60      1.00      0.75         6
+            Medieval History       0.00      0.00      0.00         1
+            Medieval Romance       0.33      1.00      0.50         1
+                      Memoir       0.52      0.83      0.64       105
+                      Menage       0.33      1.00      0.50         1
+               Mental Health       0.37      0.68      0.47        28
+              Mental Illness       0.13      0.29      0.18         7
+                    Mermaids       0.00      0.00      0.00         0
+                 Metaphysics       0.00      0.00      0.00         0
+                Microhistory       0.00      0.00      0.00         0
+                Middle Grade       0.55      0.83      0.66        70
+            Military Fiction       0.50      0.63      0.56        19
+            Military History       0.43      0.75      0.55         4
+            Military Romance       0.00      0.00      0.00         1
+    Military Science Fiction       0.50      1.00      0.67         1
+                      Modern       0.09      0.17      0.12         6
+             Modern Classics       0.00      0.00      0.00         0
+                       Money       0.75      0.75      0.75         4
+                    Monsters       0.00      0.00      0.00         0
+                     Morocco       0.00      0.00      0.00         1
+              Mountaineering       0.00      0.00      0.00         0
+              Murder Mystery       0.27      1.00      0.43         3
+                       Music       0.53      0.67      0.59        12
+                    Musicals       0.00      0.00      0.00         0
+                   Musicians       0.00      0.00      0.00         0
+                     Mystery       0.78      0.74      0.76       248
+            Mystery Thriller       0.67      0.83      0.74       124
+                   Mysticism       0.00      0.00      0.00         0
+                   Mythology       0.68      0.68      0.68        25
+     Native American History       0.00      0.00      0.00         0
+            Native Americans       0.00      0.00      0.00         0
+             Natural History       0.00      0.00      0.00         0
+                      Nature       0.60      0.80      0.69        15
+               Naval History       0.00      0.00      0.00         0
+                Neuroscience       0.33      0.75      0.46         4
+                   New Adult       0.39      0.41      0.40        39
+           New Adult Romance       0.00      0.00      0.00         0
+                     New Age       0.20      0.50      0.29         2
+                   New Weird       0.00      0.00      0.00         0
+                    New York       0.02      0.40      0.05         5
+                     Nigeria       0.00      0.00      0.00         0
+                 Nobel Prize       0.01      0.50      0.03         2
+                        Noir       0.11      0.50      0.18         2
+                  Nonfiction       0.90      0.89      0.90       417
+                 Nordic Noir       0.00      0.00      0.00         0
+                     Novella       1.00      1.00      1.00         1
+                      Novels       0.47      0.59      0.52       192
+                   Nutrition       0.33      1.00      0.50         1
+                      Occult       0.33      1.00      0.50         1
+                    Outdoors       0.00      0.00      0.00         0
+                         Own       0.00      0.00      0.00         0
+                    Paganism       0.00      0.00      0.00         1
+                    Pakistan       1.00      1.00      1.00         2
+               Palaeontology       0.00      0.00      0.00         0
+                  Paranormal       0.54      0.80      0.65        76
+          Paranormal Romance       0.39      0.88      0.54        25
+                   Parenting       1.00      0.64      0.78        14
+        Personal Development       0.77      0.89      0.82        84
+            Personal Finance       1.00      1.00      1.00         2
+                  Philosophy       0.70      0.68      0.69       135
+                 Photography       1.00      1.00      1.00         1
+                     Physics       0.56      0.71      0.62         7
+               Picture Books       0.50      0.64      0.56        22
+                     Pirates       0.00      0.00      0.00         0
+                 Plantagenet       1.00      1.00      1.00         1
+                       Plays       0.78      0.91      0.84        23
+                      Poetry       0.52      0.72      0.60        47
+                      Poland       1.00      1.00      1.00         1
+                      Police       0.00      0.00      0.00         1
+           Polish Literature       1.00      0.50      0.67         2
+           Political Science       0.22      0.50      0.31         4
+                    Politics       0.61      0.82      0.70        72
+                   Polyamory       0.00      0.00      0.00         0
+                    Polygamy       0.00      0.00      0.00         1
+                 Pop Culture       0.00      0.00      0.00         2
+             Popular Science       0.50      1.00      0.67         4
+                    Portugal       0.67      0.67      0.67         3
+       Portuguese Literature       1.00      0.50      0.67         2
+            Post Apocalyptic       0.50      0.47      0.48        17
+                     Poverty       0.00      0.00      0.00         2
+                      Prayer       0.67      0.67      0.67         3
+                 Prehistoric       0.50      1.00      0.67         2
+                  Prehistory       0.00      0.00      0.00         0
+                  Presidents       0.50      0.75      0.60         4
+                  Princesses       0.00      0.00      0.00         1
+                Productivity       0.41      0.78      0.54        23
+                 Programming       0.00      0.00      0.00         0
+                Prostitution       0.00      0.00      0.00         0
+                  Psychiatry       0.00      0.00      0.00         0
+              Psychoanalysis       1.00      0.50      0.67         2
+      Psychological Thriller       0.38      0.60      0.46         5
+                  Psychology       0.71      0.89      0.79       130
+                        Pulp       0.00      0.00      0.00         0
+                        Punk       0.00      0.00      0.00         0
+                       Queer       0.60      0.21      0.32        14
+                     Rabbits       0.00      0.00      0.00         0
+                        Race       0.63      0.67      0.65        18
+             Read For School       0.29      0.62      0.40         8
+           Realistic Fiction       0.44      0.71      0.54        31
+                   Reference       0.53      0.53      0.53        15
+                     Regency       0.50      1.00      0.67         1
+             Regency Romance       0.00      0.00      0.00         0
+               Relationships       0.59      0.77      0.67        13
+                    Religion       0.67      0.73      0.70        77
+                    Research       0.00      0.00      0.00         0
+                  Retellings       0.29      0.33      0.31         6
+               Reverse Harem       0.00      0.00      0.00         1
+                      Robots       0.00      0.00      0.00         0
+                 Rock N Roll       0.00      0.00      0.00         0
+                       Roman       1.00      0.50      0.67         4
+                     Romance       0.65      0.75      0.69       261
+                     Romania       0.00      0.00      0.00         0
+                    Romantic       0.02      1.00      0.03         1
+           Romantic Suspense       0.12      0.83      0.21         6
+                 Romanticism       0.00      0.00      0.00         0
+                      Russia       0.77      0.85      0.81        20
+             Russian History       1.00      0.50      0.67         2
+          Russian Literature       0.91      0.83      0.87        12
+          Russian Revolution       0.00      0.00      0.00         0
+                      Rwanda       0.33      1.00      0.50         1
+     Scandinavian Literature       1.00      0.75      0.86         4
+                      School       0.30      0.45      0.36        47
+              School Stories       0.00      0.00      0.00         0
+                     Science       0.63      0.79      0.70        73
+             Science Fiction       0.69      0.68      0.69       146
+     Science Fiction Fantasy       0.61      0.73      0.67        75
+     Science Fiction Romance       0.00      0.00      0.00         0
+                    Scotland       0.38      0.75      0.50         4
+                      Seinen       0.00      0.00      0.00         0
+                   Self Help       0.83      0.86      0.85       130
+          Serbian Literature       0.00      0.00      0.00         0
+                   Sexuality       0.50      0.50      0.50         4
+               Shapeshifters       0.30      0.86      0.44         7
+                       Shojo       0.00      0.00      0.00         0
+               Short Stories       0.53      0.48      0.50        54
+      Short Story Collection       0.00      0.00      0.00         0
+                Sierra Leone       0.00      0.00      0.00         1
+                 Singularity       0.00      0.00      0.00         0
+                  Skepticism       1.00      1.00      1.00         1
+                      Soccer       0.00      0.00      0.00         0
+               Social Issues       0.00      0.00      0.00         1
+              Social Justice       0.89      0.89      0.89         9
+                Social Media       0.20      0.50      0.29         2
+              Social Science       0.00      0.00      0.00         0
+                 Social Work       0.00      0.00      0.00         1
+                     Society       1.00      0.50      0.67         2
+                   Sociology       0.45      0.83      0.59        30
+                    Software       0.00      0.00      0.00         0
+                South Africa       0.67      1.00      0.80         2
+                    Southern       0.38      0.43      0.40         7
+             Southern Gothic       0.75      0.75      0.75         4
+                       Space       0.63      0.75      0.69        16
+                 Space Opera       0.50      0.80      0.62        10
+                       Spain       0.75      0.75      0.75         4
+           Spanish Civil War       0.00      0.00      0.00         0
+          Spanish Literature       0.50      1.00      0.67         5
+         Speculative Fiction       0.27      0.83      0.41        12
+                Spirituality       0.56      0.65      0.60        62
+                Splatterpunk       0.00      0.00      0.00         0
+                      Sports       1.00      0.70      0.82        10
+              Sports Romance       0.00      0.00      0.00         1
+                Spy Thriller       0.50      0.67      0.57         3
+                   Star Trek       0.00      0.00      0.00         1
+                   Star Wars       0.00      0.00      0.00         0
+                   Steampunk       1.00      0.50      0.67         6
+                   Storytime       1.00      1.00      1.00         1
+                  Street Art       0.00      0.00      0.00         0
+                       Sudan       1.00      0.33      0.50         3
+                 Superheroes       0.02      1.00      0.04         1
+                    Superman       0.00      0.00      0.00         0
+                Supernatural       0.21      0.53      0.30        15
+                     Surreal       0.00      0.00      0.00         0
+                    Survival       0.67      0.40      0.50         5
+                    Suspense       0.63      0.78      0.70       101
+              Sustainability       0.50      1.00      0.67         1
+                      Sweden       0.00      0.00      0.00         0
+          Swedish Literature       0.25      1.00      0.40         1
+           Sword and Sorcery       0.00      0.00      0.00         0
+                      Taoism       1.00      1.00      1.00         2
+                       Tarot       0.00      0.00      0.00         0
+                    Tasmania       0.00      0.00      0.00         0
+                         Tea       0.00      0.00      0.00         0
+                    Teaching       1.00      0.50      0.67         2
+                   Technical       0.00      0.00      0.00         0
+                  Technology       0.80      0.57      0.67         7
+                        Teen       0.29      0.47      0.36        17
+                   Terrorism       1.00      1.00      1.00         1
+                   Textbooks       0.00      0.00      0.00         0
+The United States Of America       0.00      0.00      0.00         1
+                   The World       0.00      0.00      0.00         1
+                     Theatre       0.65      0.88      0.75        17
+                     Thelema       0.00      0.00      0.00         1
+                    Theology       0.45      0.87      0.59        15
+                      Theory       0.45      0.83      0.59         6
+                    Thriller       0.69      0.78      0.73       179
+                 Time Travel       0.38      0.31      0.34        16
+                     Tragedy       0.00      0.00      0.00         0
+                      Trains       0.00      0.00      0.00         0
+                 Transgender       0.00      0.00      0.00         0
+                   Transport       0.00      0.00      0.00         0
+                      Travel       0.73      0.46      0.56        24
+                  Travelogue       0.17      1.00      0.29         1
+                  True Crime       0.63      0.63      0.63        19
+                  True Story       0.01      0.50      0.01         2
+                Tudor Period       0.33      0.50      0.40         2
+                     Turkish       1.00      1.00      1.00         1
+          Turkish Literature       1.00      1.00      1.00         1
+                          Tv       0.00      0.00      0.00         0
+                     Ukraine       0.00      0.00      0.00         1
+                  Unfinished       1.00      0.40      0.57         5
+                    Unicorns       0.00      0.00      0.00         0
+               United States       0.00      0.00      0.00         0
+                       Urban       0.00      0.00      0.00         0
+               Urban Fantasy       0.48      0.78      0.59        37
+              Urban Planning       0.00      0.00      0.00         0
+                    Urbanism       0.00      0.00      0.00         0
+               Us Presidents       0.00      0.00      0.00         0
+                      Utopia       0.00      0.00      0.00         0
+                    Vampires       0.44      0.88      0.58        24
+                       Vegan       0.50      1.00      0.67         1
+                  Vegetarian       0.50      1.00      0.67         1
+                   Victorian       0.50      0.67      0.57         6
+                 Video Games       0.00      0.00      0.00         0
+                         War       0.56      0.68      0.62        65
+               Weird Fiction       0.00      0.00      0.00         0
+                  Weird West       0.00      0.00      0.00         0
+                  Werewolves       1.00      0.67      0.80         6
+                    Westerns       0.33      0.50      0.40         6
+                       Wicca       0.00      0.00      0.00         0
+                    Wildlife       0.00      0.00      0.00         0
+                  Witchcraft       0.00      0.00      0.00         0
+                     Witches       0.36      0.45      0.40        11
+                      Wolves       0.00      0.00      0.00         0
+                      Womens       0.29      0.67      0.40         6
+              Womens Fiction       0.02      1.00      0.03         2
+               World History       0.02      1.00      0.03         1
+                 World War I       0.00      0.00      0.00         0
+                World War II       0.59      0.73      0.66        26
+                     Writing       0.60      0.43      0.50         7
+                 Young Adult       0.64      0.72      0.68       257
+    Young Adult Contemporary       0.04      1.00      0.07         1
+         Young Adult Fantasy       0.43      0.90      0.58        10
+      Young Adult Paranormal       0.00      0.00      0.00         0
+         Young Adult Romance       1.00      1.00      1.00         1
+               Young Readers       0.00      0.00      0.00         0
+                         Zen       1.00      1.00      1.00         1
+                    Zimbabwe       0.00      0.00      0.00         0
+                     Zombies       0.67      0.60      0.63        10
+
+                   micro avg       0.52      0.73      0.61     10029
+                   macro avg       0.34      0.43      0.35     10029
+                weighted avg       0.63      0.73      0.66     10029
+                 samples avg       0.50      0.68      0.56     10029
+
+2026-01-27 21:25:23,724 | INFO | Threshold optimization completed successfully.
